@@ -1,4 +1,4 @@
-FROM docker.io/rust:1.99-bookworm AS builder
+FROM docker.io/rust:1.101-bookworm AS builder
 WORKDIR /build
 COPY . .
 RUN cargo build --release
